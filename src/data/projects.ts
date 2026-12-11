@@ -8,7 +8,7 @@ export const projects: Project[] = [
     kind: "personal",
     summary:
       "내 블로그를 엿보는 AI 고양이 컨셉으로, Next.js와 Supabase에 Gemini API를 연동해 만든 개발 기록 블로그",
-    period: "2026.04 – 2026.05",
+    period: "2026.04 - 2026.05",
     members: "개인 (1개월)",
     role: "기획·개발 전체 (디자인은 AI 도구 활용)",
     stack: [
@@ -40,7 +40,14 @@ export const projects: Project[] = [
         "Vercel Cron으로 AI 자동 포스팅을 운영 중",
       ],
       screens: [
-        // 이미 채운 스크린샷 그대로
+        {
+          image: "/images/projects/z-cat/screen-1.png",
+          caption: "관리자 페이지에서 게시 상태별 탭으로 글을 걸러 보는 화면",
+        },
+        {
+          image: "/images/projects/z-cat/screen-2.png",
+          caption: "Gemini API로 문체를 변환해 Velog에서 옮겨 온 게시글",
+        },
       ],
       techStack: [
         {
@@ -369,9 +376,10 @@ export const projects: Project[] = [
             "방장이 나가면 아무도 확정할 수 없는 투표가 남는 문제 (설계 중에 발견)",
           problem:
             "방장이 그룹을 나가면, 진행 중인 투표가 아무도 확정할 수 없는 상태로 남을 수 있었습니다.",
-          cause: "[README 5번의 원인 문장]",
+          cause:
+            "확정과 확정 취소는 투표를 만든 사람만 할 수 있는데, 처음 설계에서는 방장이 나갈 때 방장 역할만 다음 멤버에게 넘겼습니다.",
           solution:
-            "그룹 나가기 DB 함수에서 가장 먼저 들어온 멤버에게 방장을 넘길 때, 진행 중인 투표의 주인도 새 방장에게 함께 넘기도록 했습니다.",
+            "그룹 나가기 DB 함수에서 가장 먼저 들어온 멤버에게 방장을 넘길 때, 나가는 사람이 만든 투표의 주인도 새 방장에게 함께 넘기고 그 그룹에 남긴 응답도 정리했습니다. 여러 명이 동시에 나가도 꼬이지 않게 그룹 줄을 잠그고(for update) 한 번에 처리합니다.",
         },
       ],
       learned: [
