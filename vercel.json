@@ -1,3 +1,10 @@
 {
+  "redirects": [
+    {
+      "source": "/projects/moilrae",
+      "destination": "/projects/moillae",
+      "permanent": true
+    }
+  ],
   "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
 }

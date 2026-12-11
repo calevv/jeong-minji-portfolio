@@ -193,9 +193,9 @@ export const projects: Project[] = [
     },
   },
   {
-    slug: "moilrae",
+    slug: "moillae",
     title: "모일래",
-    cover: "/images/projects/moilrae/cover.png",
+    cover: "/images/projects/moillae/cover.png",
     status: "live",
     kind: "personal",
     summary: "친구 그룹이 후보 시간에 투표해 모일 시간을 정하는 웹 앱",
@@ -237,7 +237,7 @@ export const projects: Project[] = [
       techStack: [
         { area: "프론트엔드", items: "React, TypeScript, Vite" },
         { area: "스타일", items: "Tailwind CSS v4 (@theme 디자인 토큰)" },
-        { area: "라우팅", items: "React Router v7 (Data 모드)" },
+        { area: "라우팅", items: "React Router v8 (createBrowserRouter)" },
         { area: "상태 관리", items: "Zustand v5" },
         {
           area: "백엔드",
