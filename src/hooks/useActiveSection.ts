@@ -4,10 +4,7 @@ export default function useActiveSection(ids: string[], enabled: boolean) {
   const [activeId, setActiveId] = useState<string | null>(null);
 
   useEffect(() => {
-    if (!enabled) {
-      setActiveId(null);
-      return;
-    }
+    if (!enabled) return;
 
     const observer = new IntersectionObserver(
       (entries) => {
@@ -31,5 +28,5 @@ export default function useActiveSection(ids: string[], enabled: boolean) {
     return () => observer.disconnect();
   }, [ids, enabled]);
 
-  return activeId;
+  return enabled ? activeId : null;
 }
